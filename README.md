@@ -34,317 +34,335 @@ Publish the website in the given URL.
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Tasty Bites Restaurant</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background-color: #fff5eb;
-        }
-
-        header {
-            background-color: #8b2500;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 35px;
-        }
-
-        header p {
-            font-size: 16px;
-        }
-
-        h2 {
-            text-align: center;
-            color: #8b2500;
-            margin-top: 30px;
-        }
-
-        .menu {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
-            padding: 20px;
-        }
-
-        .food {
-            background-color: white;
-            width: 200px;
-            padding: 15px;
-            text-align: center;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px #ccc;
-        }
-
-        .food .emoji {
-            font-size: 55px;
-        }
-
-        .food h3 {
-            color: #8b2500;
-        }
-
-        .food p {
-            font-weight: bold;
-            color: #555;
-        }
-
-        button {
-            background-color: #e85d04;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 14px;
-        }
-
-        button:hover {
-            background-color: #b83b00;
-        }
-
-        .cart {
-            background-color: white;
-            max-width: 500px;
-            margin: 20px auto;
-            padding: 20px;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px #ccc;
-        }
-
-        .cart h2 {
-            margin-top: 5px;
-        }
-
-        .cart-item {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid #ddd;
-            padding: 10px 0;
-            gap: 10px;
-        }
-
-        .remove {
-            background-color: #dc3545;
-            padding: 6px 10px;
-        }
-
-        .total {
-            text-align: right;
-            color: #8b2500;
-            font-size: 20px;
-            font-weight: bold;
-            margin-top: 20px;
-        }
-
-        .order {
-            width: 100%;
-            background-color: #218838;
-            margin-top: 15px;
-            font-size: 17px;
-        }
-
-        footer {
-            background-color: #8b2500;
-            color: white;
-            text-align: center;
-            padding: 15px;
-            margin-top: 30px;
-        }
-    </style>
+    <title>Food Paradise - Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
-    <h1>🍽️ TASTY BITES</h1>
+    <h1>FOOD PARADISE</h1>
     <p>Delicious Food, Happy Moments!</p>
 </header>
 
-<h2>Our Food Menu</h2>
+<nav>
+    <a href="home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="admin.html">ADMINISTRATION</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
 
-<div class="menu">
+<img src="images/banner.jpg" class="banner">
 
-    <div class="food">
-        <div class="emoji">🍔</div>
-        <h3>Burger</h3>
-        <p>₹120</p>
-        <button onclick="addToCart('Burger',120)">
-            Add to Cart
-        </button>
-    </div>
+<div class="container">
+    <h2>Welcome to Food Paradise</h2>
 
-    <div class="food">
-        <div class="emoji">🍕</div>
-        <h3>Pizza</h3>
-        <p>₹250</p>
-        <button onclick="addToCart('Pizza',250)">
-            Add to Cart
-        </button>
-    </div>
+    <p>
+        Welcome to Food Paradise! We serve delicious,
+        fresh and quality food for everyone.
+        Enjoy tasty meals with your family and friends.
+    </p>
 
-    <div class="food">
-        <div class="emoji">🍝</div>
-        <h3>Pasta</h3>
-        <p>₹180</p>
-        <button onclick="addToCart('Pasta',180)">
-            Add to Cart
-        </button>
-    </div>
+    <h2>Our Specialities</h2>
 
-    <div class="food">
-        <div class="emoji">🍟</div>
-        <h3>French Fries</h3>
-        <p>₹90</p>
-        <button onclick="addToCart('French Fries',90)">
-            Add to Cart
-        </button>
-    </div>
-
-    <div class="food">
-        <div class="emoji">🥪</div>
-        <h3>Sandwich</h3>
-        <p>₹100</p>
-        <button onclick="addToCart('Sandwich',100)">
-            Add to Cart
-        </button>
-    </div>
-
-    <div class="food">
-        <div class="emoji">🥤</div>
-        <h3>Milkshake</h3>
-        <p>₹80</p>
-        <button onclick="addToCart('Milkshake',80)">
-            Add to Cart
-        </button>
-    </div>
-
+    <p>Fresh Ingredients | Best Taste | Friendly Service</p>
 </div>
 
-<div class="cart">
+<footer>
+    <p>Created by Dharsha | Food Paradise © 2026</p>
+</footer>
 
-    <h2>🛒 Your Cart</h2>
+</body>
+</html>
 
-    <div id="cartItems">
-        Your cart is empty!
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Paradise - Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>OUR MENU</h1>
+    <p>Delicious Food, Happy Moments!</p>
+</header>
+
+<nav>
+    <a href="home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="administration.html">ADMINISTRATION</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
+
+<div class="container">
+    <h2>Our Delicious Food Items</h2>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1563379091339-03246963d96a?w=400">
+        <h3>Chicken Biryani</h3>
+        <p>₹180</p>
     </div>
 
-    <div class="total">
-        Total: ₹<span id="total">0</span>
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=400">
+        <h3>Veg Fried Rice</h3>
+        <p>₹120</p>
     </div>
 
-    <button class="order" onclick="placeOrder()">
-        Place Order
-    </button>
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=400">
+        <h3>Masala Dosa</h3>
+        <p>₹80</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=400">
+        <h3>Paneer Butter Masala</h3>
+        <p>₹160</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=400">
+        <h3>Pizza</h3>
+        <p>₹200</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400">
+        <h3>Burger</h3>
+        <p>₹100</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=400">
+        <h3>Idli</h3>
+        <p>₹40</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=400">
+        <h3>Parotta</h3>
+        <p>₹50</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400">
+        <h3>Sandwich</h3>
+        <p>₹90</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1501446529957-6226bd447c46?w=400">
+        <h3>Ice Cream</h3>
+        <p>₹60</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400">
+        <h3>Chocolate Cake</h3>
+        <p>₹100</p>
+    </div>
+
+    <div class="food">
+        <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400">
+        <h3>Fresh Juice</h3>
+        <p>₹70</p>
+    </div>
 
 </div>
 
 <footer>
-    <p>Thank you for visiting Tasty Bites! ❤️</p>
+    <p>Created by Dharsha | Food Paradise © 2026</p>
 </footer>
-
-<script>
-
-    let cart = [];
-
-    function addToCart(name, price) {
-
-        let item = cart.find(food => food.name === name);
-
-        if (item) {
-            item.quantity++;
-        }
-        else {
-            cart.push({
-                name: name,
-                price: price,
-                quantity: 1
-            });
-        }
-
-        displayCart();
-    }
-
-    function displayCart() {
-
-        let cartItems = document.getElementById("cartItems");
-        let total = 0;
-
-        cartItems.innerHTML = "";
-
-        if (cart.length === 0) {
-            cartItems.innerHTML = "Your cart is empty!";
-        }
-
-        cart.forEach((item, index) => {
-
-            let amount = item.price * item.quantity;
-            total += amount;
-
-            cartItems.innerHTML += `
-                <div class="cart-item">
-                    <span>
-                        ${item.name} x ${item.quantity}
-                        = ₹${amount}
-                    </span>
-
-                    <button class="remove"
-                    onclick="removeItem(${index})">
-                        Remove
-                    </button>
-                </div>
-            `;
-        });
-
-        document.getElementById("total").innerText = total;
-    }
-
-    function removeItem(index) {
-
-        cart.splice(index, 1);
-
-        displayCart();
-    }
-
-    function placeOrder() {
-
-        if (cart.length === 0) {
-            alert("Please add some food to your cart!");
-        }
-        else {
-
-            let total = 0;
-
-            cart.forEach(item => {
-                total += item.price * item.quantity;
-            });
-
-            alert(
-                "Thank you for ordering!\n" +
-                "Your total bill is ₹" + total
-            );
-
-            cart = [];
-            displayCart();
-        }
-    }
-
-</script>
 
 </body>
 </html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Administration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>OUR ADMINISTRATION</h1>
+    <p>Meet Our Team</p>
+</header>
+
+<nav>
+    <a href="home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="administration.html">ADMINISTRATION</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
+
+<div class="container">
+
+    <h2>Our Management Team</h2>
+
+    <div class="person">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg">
+        <h3>Arun Kumar</h3>
+        <p>Managing Director</p>
+    </div>
+
+    <div class="person">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg">
+        <h3>Priya</h3>
+        <p>Restaurant Manager</p>
+    </div>
+
+    <div class="person">
+        <img src="https://randomuser.me/api/portraits/men/45.jpg">
+        <h3>Rahul</h3>
+        <p>Head Chef</p>
+    </div>
+
+    <div class="person">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg">
+        <h3>Anitha</h3>
+        <p>Assistant Manager</p>
+    </div>
+
+    <div class="person">
+        <img src="https://randomuser.me/api/portraits/men/52.jpg">
+        <h3>Vijay</h3>
+        <p>Customer Relations Officer</p>
+    </div>
+
+    <div class="person">
+        <img src="https://randomuser.me/api/portraits/women/65.jpg">
+        <h3>Divya</h3>
+        <p>Accounts Manager</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Created by Dharsha | Food Paradise © 2026</p>
+</footer>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CONTACT US</h1>
+</header>
+
+<nav>
+    <a href="home.html">HOME</a>
+    <a href="menu.html">MENU</a>
+    <a href="admin.html">ADMINISTRATION</a>
+    <a href="contact.html">CONTACT US</a>
+</nav>
+
+<div class="container">
+
+    <h2>Get In Touch With Us</h2>
+
+    <h3>Restaurant Name: Food Paradise</h3>
+
+    <p><b>Address:</b> 25, Anna Nagar, Chennai, Tamil Nadu</p>
+
+    <p><b>Phone:</b> +91 98765 43210</p>
+
+    <p><b>Email:</b> foodparadise@gmail.com</p>
+
+    <p><b>Opening Hours:</b> 10 AM to 10 PM</p>
+
+</div>
+
+<footer>
+    <p>Created by Dharsha | Food Paradise © 2026</p>
+</footer>
+
+</body>
+</html>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+}
+
+header {
+    background-color: #713b25;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #d97736;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #713b25;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #713b25;
+}
+
+.food, .person {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+    vertical-align: top;
+}
+
+.food img, .person img {
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food h3, .person h3 {
+    color: #713b25;
+}
+
+footer {
+    background-color: #713b25;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
 '''
 
 ## OUTPUT:
-## ![alt text](<Screenshot 2026-12-13 135348.png>)
-## ![alt text](<Screenshot 2026-12-13 135408.png>)
+## ![alt text](<Screenshot 2026-12-13 224951.png>)
+## ![alt text](<Screenshot 2026-12-13 225028.png>)
+## ![alt text](<Screenshot 2026-12-13 225101.png>)
+## ![alt text](<Screenshot 2026-12-13 225114.png>)
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.

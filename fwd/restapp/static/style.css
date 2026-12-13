@@ -1,0 +1,68 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ef;
+}
+
+header {
+    background-color: #713b25;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #d97736;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #713b25;
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #713b25;
+}
+
+.food, .person {
+    display: inline-block;
+    width: 220px;
+    margin: 15px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ccc;
+    vertical-align: top;
+}
+
+.food img, .person img {
+    width: 200px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.food h3, .person h3 {
+    color: #713b25;
+}
+
+footer {
+    background-color: #713b25;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
